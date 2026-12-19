@@ -10,7 +10,6 @@ def subtract(a, b):
 def multiply(a, b):
     return a * b
 
-
 # Automated test cases
 class TestCalculator(unittest.TestCase):
 
